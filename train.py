@@ -1,8 +1,8 @@
 import os
 
 os.environ["TF_USE_LEGACY_KERAS"] = "1"
-from transformers import TFAutoModel
 import tensorflow as tf
+from transformers import TFAutoModel
 
 MAX_LENGTH = 64
 BATCH_SIZE = 32

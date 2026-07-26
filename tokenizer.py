@@ -1,7 +1,7 @@
-import pandas as pd
 import numpy as np
-from transformers import BertTokenizer
+import pandas as pd
 from sklearn.preprocessing import LabelEncoder
+from transformers import BertTokenizer
 
 df = pd.read_csv("twitter_training.csv", header=None)
 df = df.dropna(subset=[3])

@@ -2,18 +2,18 @@ import os
 
 os.environ["TF_USE_LEGACY_KERAS"] = "1"
 os.environ["TF_CPP_MIN_LOG_LEVEL"] = "3"
-import tensorflow as tf
-from transformers import BertTokenizer
-import pandas as pd
 import numpy as np
-from sklearn.preprocessing import LabelEncoder
+import pandas as pd
+import tensorflow as tf
 from sklearn.metrics import (
     accuracy_score,
     confusion_matrix,
-    precision_score,
     f1_score,
+    precision_score,
     recall_score,
 )
+from sklearn.preprocessing import LabelEncoder
+from transformers import BertTokenizer
 
 MAX_LENGTH = 64
 
