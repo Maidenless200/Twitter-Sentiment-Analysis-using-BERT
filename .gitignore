@@ -1,4 +1,6 @@
 .genz
 twitter_training.csv
 twitter_validation.csv
-
+labels.npy
+xids.npy
+xmask.npy
