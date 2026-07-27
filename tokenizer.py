@@ -11,7 +11,7 @@ tokens = tokenizer(
     df[3].to_list(),
     add_special_tokens=True,
     truncation=True,
-    max_length=64,
+    max_length=104,
     padding="max_length",
     return_tensors="np",
 )

@@ -1,11 +1,12 @@
 import os
 
+os.environ["TF_CPP_MIN_LOG_LEVEL"] = "3"
 os.environ["TF_USE_LEGACY_KERAS"] = "1"
 import tensorflow as tf
 from transformers import TFAutoModel
 
-MAX_LENGTH = 64
-BATCH_SIZE = 32
+MAX_LENGTH = 104
+BATCH_SIZE = 16
 
 bert = TFAutoModel.from_pretrained("bert-base-cased", from_pt=False)
 

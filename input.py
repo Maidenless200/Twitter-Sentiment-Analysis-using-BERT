@@ -14,7 +14,7 @@ def mapping(input_ids, mask, labels):
 
 dataset = dataset.map(mapping)
 
-batch_size = 32
+batch_size = 16
 dataset = dataset.shuffle(10000).batch(batch_size=batch_size, drop_remainder=True)
 split = 0.9
 size = int((Xids.shape[0] / batch_size) * split)

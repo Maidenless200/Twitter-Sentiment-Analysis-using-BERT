@@ -15,7 +15,7 @@ from sklearn.metrics import (
 from sklearn.preprocessing import LabelEncoder
 from transformers import BertTokenizer
 
-MAX_LENGTH = 64
+MAX_LENGTH = 104
 
 
 model = tf.keras.models.load_model("main-model", compile=False)
@@ -36,7 +36,7 @@ tokens = tokenizer(
 
 pred = model.predict(
     {"input_ids": tokens["input_ids"], "attention_mask": tokens["attention_mask"]},
-    batch_size=32,
+    batch_size=16,
 )
 y_pred = np.argmax(pred, axis=1)
 confidence = np.max(pred, axis=1)
