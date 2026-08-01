@@ -70,20 +70,11 @@ cm = confusion_matrix(y_true, y_pred)
 cm_df = pd.DataFrame(cm, index=class_name, columns=class_name)
 print(cm_df)
 
-f1_score_macro = f1_score(y_true, y_pred, average="macro")
-print(f"\nF1 score(macro)={f1_score_macro:.4f}")
+f1_scores = f1_score(y_true, y_pred)
+print(f"\nF1 score={f1_scores:.4f}")
 
-f1_score_weighted = f1_score(y_true, y_pred, average="weighted")
-print(f"F1 score(weighted)={f1_score_weighted:.4f}")
+precision_scores = precision_score(y_true, y_pred)
+print(f"Precision Score={precision_scores:.4f}")
 
-precision_score_macro = precision_score(y_true, y_pred, average="macro")
-print(f"Precision Score(macro)={precision_score_macro:.4f}")
-
-precision_score_weighted = precision_score(y_true, y_pred, average="weighted")
-print(f"Precision Score(weighted)={precision_score_weighted:.4f}")
-
-recall_score_macro = recall_score(y_true, y_pred, average="macro")
-print(f"Recall Score(macro)={recall_score_macro:.4f}")
-
-recall_score_weighted = recall_score(y_true, y_pred, average="weighted")
-print(f"Recall Score(weighted)={recall_score_weighted:.4f}")
+recall_scores = recall_score(y_true, y_pred)
+print(f"Recall Score={recall_scores:.4f}")
