@@ -38,6 +38,27 @@ python test.py
 
 `test.py` prints accuracy and a confusion matrix before calculating F1, precision, and recall. Because this is a four-class task, the current calls to `f1_score`, `precision_score`, and `recall_score` need a multiclass `average` setting (for example, `average="weighted"`) to complete successfully with modern scikit-learn.
 
+## Results
+
+Evaluation on the validation set produced an accuracy of **0.9630**.
+
+| Metric | Macro average | Weighted average |
+| --- | ---: | ---: |
+| F1 score | 0.9631 | 0.9631 |
+| Precision | 0.9640 | 0.9635 |
+| Recall | 0.9626 | 0.9630 |
+
+### Confusion matrix
+
+Rows are true labels and columns are predicted labels.
+
+| True / Predicted | Irrelevant | Negative | Neutral | Positive |
+| --- | ---: | ---: | ---: | ---: |
+| Irrelevant | 165 | 2 | 1 | 4 |
+| Negative | 1 | 254 | 7 | 4 |
+| Neutral | 2 | 0 | 275 | 8 |
+| Positive | 3 | 0 | 5 | 269 |
+
 ## Generated artifacts
 
 The NumPy arrays, TensorFlow datasets, saved model, and source Twitter CSVs are ignored by Git. `predictions.csv` is an example prediction export produced by the evaluation script.
